@@ -4,11 +4,15 @@ body {
 }
 
 .header {
-    height: 80px;
+    height: 70px;
     padding: 0 80px;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #FFFFFF;
 }
 
 .logo img {
@@ -364,6 +368,8 @@ body {
 
 .choose-images {
     width: 570px;
+    position: relative;
+    filter: drop-shadow(1px 4px 12px rgba(0, 0, 0, 0.10));
 }
 
 .choose-images input {
