@@ -598,3 +598,150 @@ html {
         transform: rotate(360deg);
     }
 }
+
+/* SPARKLE EFFECT */
+.sparkles {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 999;
+    overflow: hidden;
+}
+
+/* 반짝이 기본 설정 */
+.sparkles span {
+    position: absolute;
+    width: 11px;
+    height: 11px;
+
+    animation: sparkle-float 9s ease-in-out infinite alternate;
+}
+
+/* 부드러운 외부 광선 */
+.sparkles span::before {
+    content: "";
+    position: absolute;
+    inset: -8px;
+
+    background: radial-gradient(circle,
+            rgba(255, 255, 255, 0.7) 0%,
+            rgba(255, 255, 255, 0.28) 18%,
+            rgba(255, 255, 255, 0.1) 38%,
+            rgba(255, 255, 255, 0.03) 58%,
+            rgba(255, 255, 255, 0) 78%);
+
+    filter: blur(3px);
+}
+
+/* 십자형 반짝이 */
+.sparkles span::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: radial-gradient(circle,
+            rgba(255, 255, 255, 1) 0%,
+            rgba(255, 255, 255, 0.95) 15%,
+            rgba(255, 255, 255, 0.65) 45%,
+            rgba(255, 255, 255, 0) 100%);
+
+    clip-path: shape(from 50% 0%,
+            curve to 62% 38% with 53% 25%,
+            curve to 100% 50% with 75% 47%,
+            curve to 62% 62% with 75% 53%,
+            curve to 50% 100% with 53% 75%,
+            curve to 38% 62% with 47% 75%,
+            curve to 0% 50% with 25% 53%,
+            curve to 38% 38% with 25% 47%,
+            curve to 50% 0% with 47% 25%,
+            close);
+}
+
+/* 개별 반짝이 위치 및 크기 */
+.sparkles span:nth-child(1) {
+    top: 15%;
+    left: 10%;
+    animation-delay: -2s;
+}
+
+.sparkles span:nth-child(2) {
+    top: 35%;
+    left: 30%;
+    width: 8px;
+    height: 8px;
+    animation-delay: -5s;
+}
+
+.sparkles span:nth-child(3) {
+    top: 70%;
+    left: 20%;
+    animation-delay: -7s;
+}
+
+.sparkles span:nth-child(4) {
+    top: 20%;
+    left: 65%;
+    width: 14px;
+    height: 14px;
+    animation-delay: -3s;
+}
+
+.sparkles span:nth-child(5) {
+    top: 55%;
+    left: 85%;
+    animation-delay: -6s;
+}
+
+.sparkles span:nth-child(6) {
+    top: 85%;
+    left: 45%;
+    width: 7px;
+    height: 7px;
+    animation-delay: -1s;
+}
+
+.sparkles span:nth-child(7) {
+    top: 40%;
+    left: 50%;
+    animation-delay: -8s;
+}
+
+.sparkles span:nth-child(8) {
+    top: 80%;
+    left: 75%;
+    width: 9px;
+    height: 9px;
+    animation-delay: -4s;
+}
+
+.sparkles span:nth-child(9) {
+    top: 10%;
+    left: 90%;
+    animation-delay: -9s;
+}
+
+.sparkles span:nth-child(10) {
+    top: 65%;
+    left: 5%;
+    width: 7px;
+    height: 7px;
+    animation-delay: -3.5s;
+}
+
+/* 반짝이 움직임 */
+@keyframes sparkle-float {
+    0% {
+        transform: translate(0, 0);
+        opacity: 0.2;
+    }
+
+    50% {
+        transform: translate(20px, -30px);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translate(-15px, -65px);
+        opacity: 0.3;
+    }
+}
