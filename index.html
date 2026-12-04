@@ -18,12 +18,18 @@
         </a>
 
         <nav class="menu">
+            <button type="button" class="music-btn" aria-label="음악 재생">
+                <img src="images/music-off.png" alt="" class="music-icon">
+            </button>
+
             <a href="#about">ABOUT</a>
             <a href="#character">CHARACTER</a>
             <a href="#story">STORY</a>
-            <a href="#choose">♥</a>
+            <a href="#choose">CHOICE</a>
         </nav>
     </header>
+
+
 
 
     <main>
@@ -36,7 +42,12 @@
                 <img src="images/heart-default.png" class="heart-default" alt="">
                 <img src="images/heart-hover.png" class="heart-hover" alt="">
             </a>
+
+            <button type="button" class="lp-btn" aria-label="음악 재생">
+                <img src="images/lp.png" alt="">
+            </button>
         </section>
+
 
 
 
@@ -50,9 +61,10 @@
                 </h2>
                 <p class="about-description">
                     누구나 자신이 삶의 주인공이라 믿지만, 인생은 언제나 뜻대로 흘러가지는 않는다.<br><br>
-                    짝사랑의 환상과 현실의 굴욕 사이에서 좌충우돌하는 여고생 하토리의 리얼한 감정선을 거침없는 코믹 연기와<br>
-                    감각적인 연출로 풀어낸 웰메이드 학원 로맨틱 코미디!
+                    짝사랑의 환상과 현실의 굴욕 사이에서 좌충우돌하는 여고생 하토리의 리얼한 감정선을<br>
+                    거침없는 코믹 연기와 감각적인 연출로 풀어낸 웰메이드 학원 로맨틱 코미디!
                 </p>
+
                 <a href="https://youtu.be/LOuO-YRzlBg?si=IYLuJyQrcvG1SlBb" class="trailer-button">공식 예고편 보러가기</a>
                 <div class="about-details">
                     <div class="detail-row">
@@ -80,10 +92,8 @@
                         <span>키리타니 미레이, 야마자키 켄토, 사카구치 켄타로</span>
                     </div>
                 </div>
-            </div>
 
-
-            </div>
+        </section>
 
 
         </section>
@@ -123,8 +133,8 @@
                     아니면, 내가 좋아하는 사람?
                 </h2>
                 <p class="story-description">
-                    오랜 소꿉친구인 리타를 남몰래 마음에 품어온 하토리. 언젠가는 리타와 연인이 될 것이라는 믿음 속에 살아가던<br>
-                    그녀는, 리타가 조용하고 수수한 동급생 아다치와 사귀기 시작하자 충격에 빠진다.<br><br>
+                    오랜 소꿉친구인 리타를 남몰래 마음에 품어온 하토리. 언젠가는 리타와 연인이 될 것이라는 믿음 속에 살아가던 그녀는,<br>
+                    리타가 조용하고 수수한 동급생 아다치와 사귀기 시작하자 충격에 빠진다.<br><br>
 
                     여주인공이라 믿었던 자신이 한순간에 조연으로 전락했다는 좌절감 속에서, 학교 최고의 인기남 코스케가 다가와<br>
                     하토리의 상처받은 마음을 흔들어 놓는데…<br><br>
@@ -132,6 +142,9 @@
                     과연 하토리는 빼앗긴 여주인공 자리를 되찾을 수 있을까?<br>
                     아니면 새로운 사랑의 주연으로 다시 태어날 것인가?
                 </p>
+
+
+
                 <a href="https://wwws.warnerbros.co.jp/heroine-shikkaku/about/p_note.html#ppage01"
                     class="story-button">스틸컷 보러가기</a>
 
@@ -153,8 +166,9 @@
         <section class="choose" id="choose">
             <div class="choose-heading">
                 <h2>운명의 사랑은 누구?</h2>
-                <p>운명의 상대를 선택해주세요!</p>
+                <p>당신의 마음을 훔친 주인공은?</p>
             </div>
+
 
             <div class="choose-cards">
                 <span class="choose-click">CLICK!</span>
@@ -193,10 +207,13 @@
                 <a href="#about">ABOUT</a>
                 <a href="#character">CHARACTER</a>
                 <a href="#story">STORY</a>
-                <a href="#choose">♥</a>
+                <a href="#choose">CHOICE</a>
             </nav>
         </div>
     </footer>
+
+    <audio id="bgm" src="audio/bgm.mp3" loop></audio>
+    <script src="js/player.js"></script>
 
 </body>
 

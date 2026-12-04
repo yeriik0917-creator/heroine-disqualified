@@ -15,48 +15,79 @@ body {
     background-color: #FFFFFF;
 }
 
+.music-btn {
+    width: 20px;
+    height: 20px;
+    padding: 0;
+    border: none;
+    background: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.music-icon {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
 .logo img {
     width: 140px;
     height: auto;
 }
 
+
 .menu {
     display: flex;
-    gap: 60px;
+    align-items: center;
+    gap: 76px;
 }
 
 .menu a {
     color: #3A47FF;
     text-decoration: none;
-    font-size: 16px;
+    font-size: 12px;
     font-weight: 600;
 }
 
+.menu a:hover {
+    text-decoration: underline;
+}
+
+/* HERO */
 .hero {
-    height: 972px;
+    height: 1000px;
     background-image: url("../images/hero-pc.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     position: relative;
+    overflow: hidden;
 }
 
+/* HERO TITLE */
 .hero h1 {
     position: absolute;
-    left: 80px;
-    bottom: 134px;
+    left: 50%;
+    bottom: 94px;
+    transform: translateX(-50%);
     margin: 0;
 }
 
 .hero h1 img {
-    width: 630px;
+    width: 499px;
     height: auto;
+    display: block;
 }
 
+/* HERO HEART */
 .hero-heart {
     position: absolute;
-    left: 838px;
-    top: 539px;
+    left: calc(50% + 265px);
+    top: 715px;
     width: 44px;
     height: 46px;
 }
@@ -84,61 +115,100 @@ body {
     opacity: 1;
 }
 
+/* LP PLAYER */
+.lp-btn {
+    position: absolute;
+    left: 1170px;
+    top: 391px;
+    width: 303px;
+    height: 303px;
+    padding: 0;
+    border: none;
+    background: none;
+    cursor: pointer;
+    transform: rotate(-15deg);
+}
+
+.lp-btn img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    filter: drop-shadow(1px 4px 12px rgba(0, 0, 0, 0.20));
+}
+
+/* ABOUT */
 .about {
-    min-height: 894px;
-    padding: 194px 80px 64px 80px;
+    height: 894px;
+    padding: 170px 80px 0;
+    box-sizing: border-box;
 
     display: flex;
-    gap: 65px;
+    gap: 75px;
     align-items: flex-start;
 
     background: linear-gradient(to bottom,
-            #ffffff 0%,
+            #FFFFFF 0%,
             #9A96FF 50%,
             #3A47FF 100%);
 }
 
+/* 포스터 */
 .about-poster {
-    width: 477px;
-    height: auto;
+    width: 467px;
+    height: 634px;
+    object-fit: cover;
+    margin-top: 11px;
+    filter: drop-shadow(1px 4px 15px rgba(0, 0, 0, 0.15));
 }
 
+/* 오른쪽 정보 영역 */
 .about-info {
-    color: white;
+    width: 738px;
+    flex: 1;
+    min-width: 0;
+    color: #FFFFFF;
 }
 
+/* 타이틀 */
 .about-info h2 {
-    margin: 34px 0 0 0;
+    margin: 0;
 }
 
 .about-info h2 img {
     width: 305px;
     height: auto;
+    display: block;
 }
 
+/* 소개 문구 */
 .about-description {
     color: #FFFFFF;
     font-family: "Pretendard", sans-serif;
-    font-size: 16px;
-    font-weight: 500;
-    line-height: 20px;
+    font-size: 19px;
+    font-weight: 400;
+    line-height: 28px;
     letter-spacing: -1px;
-    margin: 52px 0 0 0;
+    margin: 66px 0 0;
 }
 
+/* 예고편 버튼 */
 .trailer-button {
     display: flex;
     justify-content: center;
     align-items: center;
+
     width: 122px;
-    padding: 8px 0;
-    margin-top: 52px;
+    height: 30px;
+    box-sizing: border-box;
+
+    margin-top: 66px;
 
     background-color: #FFFFFF;
     color: #3A47FF;
     text-decoration: none;
     font-size: 12px;
-    font-weight: 500;
+    font-weight: 400;
 
     transition: all 0.3s ease;
 }
@@ -148,45 +218,51 @@ body {
     color: #FFFFFF;
 }
 
-.about-info {
-    flex: 1;
-    color: #FFFFFF;
-}
-
+/* 영화 정보 */
 .about-details {
-    margin-top: 52px;
+    margin-top: 66px;
     width: 100%;
 }
 
 .detail-row {
     display: flex;
     align-items: center;
+
+    height: 36px;
+    box-sizing: border-box;
+    margin-bottom: 14.75px;
+    padding-top: 14px;
+
     border-top: 1px solid #FFFFFF;
-    padding: 14px 0;
+
     color: #FFFFFF;
-    font-size: 20px;
+    font-size: 17px;
     font-weight: 400;
+    letter-spacing: -1px;
 }
 
 .detail-label {
-    width: 120px;
+    width: 108px;
+    flex-shrink: 0;
     font-weight: 500;
 }
 
+/* CHARACTER */
 .character {
     height: 1036px;
     box-sizing: border-box;
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 170px 188px 219px 188px;
-    gap: 160px;
+    padding: 170px 0 0;
+    gap: 152px;
+
     background: linear-gradient(to bottom,
-            #3A47FF 0%,
-            #9A96FF 50%,
+            #3A47FF 10%,
             #FFFFFF 100%);
 }
 
+/* 제목 */
 .character-heading {
     text-align: center;
     color: #FFFFFF;
@@ -194,45 +270,56 @@ body {
 
 .character-heading h2 {
     margin: 0;
-    font-size: 40px;
+    font-size: 44px;
     font-weight: 700;
+    line-height: 44px;
+    letter-spacing: -1px;
 }
 
 .character-heading p {
-    margin: 31px 0 0 0;
-    font-size: 16px;
+    margin: 31px 0 0;
+    font-size: 18px;
     font-weight: 500;
+    line-height: 28px;
+    letter-spacing: -1px;
 }
 
+/* 캐릭터 카드 영역 */
 .character-cards {
     display: flex;
     gap: 34px;
     justify-content: center;
 }
 
+/* 개별 카드 */
 .character-card {
     position: relative;
-    width: 333px;
-    height: 392px;
-    box-shadow: 1px 4px 12px 0 rgba(0, 0, 0, 0.10);
+    width: 332px;
+    height: 391px;
+    box-shadow: 1px 4px 12px rgba(0, 0, 0, 0.10);
 }
 
-
+/* 카드 이미지 */
 .character-card img {
     position: absolute;
     width: 100%;
     height: 100%;
+    object-fit: cover;
+    display: block;
     transition: opacity 0.3s ease;
 }
 
+/* 기본 이미지 */
 .card-default {
     opacity: 1;
 }
 
+/* 호버 이미지 */
 .card-hover {
     opacity: 0;
 }
 
+/* 호버 효과 */
 .character-card:hover .card-default {
     opacity: 0;
 }
@@ -241,16 +328,18 @@ body {
     opacity: 1;
 }
 
+/* STORY */
 .story {
     height: 1262px;
     box-sizing: border-box;
     background-color: #FFFFFF;
 }
 
+/* STORY 텍스트 영역 */
 .story-info {
     width: 630px;
     height: 496px;
-    margin: 156px 0 0 80px;
+    margin: 135px 0 0 80px;
 
     display: flex;
     flex-direction: column;
@@ -258,35 +347,42 @@ body {
     align-items: flex-start;
 }
 
+/* 제목 */
 .story-info h2 {
     margin: 0;
     color: #3A47FF;
     font-size: 44px;
     font-weight: 700;
-    line-height: 1.2;
+    line-height: 44px;
+    letter-spacing: -1px;
 }
 
+/* 본문 */
 .story-description {
-    width: 630px;
+    width: 847px;
     color: #3A47FF;
-    font-size: 16px;
-    font-weight: 500;
-    line-height: 20px;
+    font-size: 19px;
+    font-weight: 400;
+    line-height: 28px;
     letter-spacing: -1px;
     margin: 0;
 }
 
+/* 스틸컷 버튼 */
 .story-button {
     display: flex;
     justify-content: center;
     align-items: center;
 
-    padding: 8px 12px;
+    width: 99px;
+    height: 30px;
+    box-sizing: border-box;
+
     background-color: #3A47FF;
     color: #FFFFFF;
     text-decoration: none;
     font-size: 12px;
-    font-weight: 500;
+    font-weight: 400;
 
     transition: all 0.3s ease;
 }
@@ -296,30 +392,41 @@ body {
     color: #3A47FF;
 }
 
+/* 스틸컷 스크롤 */
 .story-scroll {
     width: 100%;
+    height: 395px;
+    box-sizing: border-box;
     overflow-x: auto;
     overflow-y: hidden;
     padding: 21px 0;
-    margin-top: 81px;
+    margin-top: 102px;
 }
 
+/* 스틸컷 이미지 배치 */
 .story-track {
     display: flex;
     gap: 17px;
     width: max-content;
 }
 
+/* 개별 이미지 */
 .story-track img {
-    width: auto;
+    width: 528px;
     height: 353px;
+    object-fit: cover;
     display: block;
 }
 
+.story-track img:last-child {
+    width: 552px;
+}
+
+/* CHOOSE */
 .choose {
     height: 1484px;
     box-sizing: border-box;
-    padding: 216px 188px 440px 188px;
+    padding: 216px 188px 0;
 
     display: flex;
     flex-direction: column;
@@ -330,6 +437,7 @@ body {
             #54FFEB 100%);
 }
 
+/* 제목 */
 .choose-heading {
     text-align: center;
     color: #3A47FF;
@@ -344,30 +452,38 @@ body {
 }
 
 .choose-heading p {
-    margin: 31px 0 0 0;
-    font-size: 16px;
+    margin: 31px 0 0;
+    font-size: 18px;
     font-weight: 500;
-    line-height: 20px;
+    line-height: 28px;
+    letter-spacing: -1px;
 }
 
+/* 카드 영역 */
 .choose-cards {
     display: flex;
     align-items: center;
     justify-content: space-between;
+
     width: 1064px;
     height: 476px;
-    margin-top: 257px;
+    margin-top: 249px;
 }
 
+/* 클릭 안내 */
 .choose-click,
 .choose-arrow {
     color: #FFB0CC;
     font-size: 20px;
     font-weight: 700;
+    line-height: 44px;
+    letter-spacing: -1px;
 }
 
+/* 선택 이미지 */
 .choose-images {
-    width: 570px;
+    width: 571px;
+    height: 476px;
     position: relative;
     filter: drop-shadow(1px 4px 12px rgba(0, 0, 0, 0.10));
 }
@@ -378,29 +494,25 @@ body {
 
 .choose-images label {
     display: block;
+    width: 100%;
+    height: 100%;
     cursor: pointer;
 }
 
 .choose-images img {
     width: 100%;
-    height: auto;
-}
-
-.choose-images {
-    width: 570px;
-    position: relative;
-}
-
-.choose-images img {
-    width: 100%;
-    height: auto;
+    height: 100%;
+    object-fit: contain;
+    display: block;
     transition: opacity 0.3s ease;
 }
 
+/* 기본 이미지 */
 .choose-rita {
     opacity: 1;
 }
 
+/* 클릭 후 이미지 */
 .choose-hiromitsu {
     position: absolute;
     top: 0;
@@ -408,6 +520,7 @@ body {
     opacity: 0;
 }
 
+/* 클릭 효과 */
 .choose-images:has(input:checked) .choose-rita {
     opacity: 0;
 }
@@ -460,4 +573,28 @@ body {
 
 html {
     scroll-behavior: smooth;
+}
+
+/* 음악 재생 시 LP 이동 */
+.lp-btn {
+    transition: transform 0.6s ease;
+}
+
+.lp-btn.is-playing {
+    transform: translateX(-120px);
+}
+
+/* LP 회전 */
+.lp-btn.is-playing img {
+    animation: lp-spin 8s linear infinite;
+}
+
+@keyframes lp-spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
 }
