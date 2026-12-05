@@ -657,6 +657,222 @@
         transform: translateX(-8.333vw);
     }
 
+    /* ABOUT */
+    .about {
+        height: auto;
+        padding: 11.8vw 5.556% 6vw;
+        gap: 5.208vw;
+    }
+
+    /* 포스터 */
+    .about-poster {
+        width: 32.43vw;
+        height: auto;
+        margin-top: 0.764vw;
+        flex-shrink: 0;
+    }
+
+    /* 타이틀 */
+    .about-info h2 img {
+        width: 21.18vw;
+        height: auto;
+    }
+
+    /* 소개 문구 */
+    .about-description {
+        font-size: 1.32vw;
+        line-height: 1.945vw;
+        margin-top: 4.583vw;
+    }
+
+    /* 예고편 버튼 */
+    .trailer-button {
+        margin-top: 4.583vw;
+    }
+
+    /* 영화 정보 */
+    .about-details {
+        margin-top: 4.583vw;
+    }
+
+    .detail-row {
+        height: auto;
+        min-height: 2.5vw;
+        margin-bottom: 1.024vw;
+        padding-top: 0.972vw;
+        font-size: 1.18vw;
+    }
+
+    .detail-label {
+        width: 7.5vw;
+    }
+
+    /* CHARACTER */
+    .character {
+        height: 71.944vw;
+        padding: 11.806vw 0 0;
+        gap: 10.556vw;
+    }
+
+    /* 제목 */
+    .character-heading h2 {
+        font-size: 3.056vw;
+        line-height: 3.056vw;
+        letter-spacing: -0.0694vw;
+    }
+
+    /* 부제목 */
+    .character-heading p {
+        margin-top: 2.153vw;
+        font-size: 1.25vw;
+        line-height: 1.944vw;
+        letter-spacing: -0.0694vw;
+    }
+
+    /* 캐릭터 카드 영역 */
+    .character-cards {
+        gap: 2.361vw;
+    }
+
+    /* 개별 카드 */
+    .character-card {
+        width: 23.056vw;
+        height: 27.153vw;
+    }
+
+    /* STORY */
+    .story {
+        height: 87.639vw;
+    }
+
+    /* 제목 및 본문 영역 */
+    .story-info {
+        width: 43.75vw;
+        height: 34.444vw;
+        margin: 9.375vw 0 0 5.556vw;
+    }
+
+    /* 제목 */
+    .story-info h2 {
+        font-size: 3.056vw;
+        line-height: 3.056vw;
+        letter-spacing: -0.0694vw;
+    }
+
+    /* 본문 */
+    .story-description {
+        width: 58.819vw;
+        font-size: 1.319vw;
+        line-height: 1.944vw;
+        letter-spacing: -0.0694vw;
+    }
+
+    /* 스틸컷 버튼 */
+    .story-button {
+        width: 6.875vw;
+        height: 2.083vw;
+        font-size: 0.833vw;
+    }
+
+    /* 스틸컷 스크롤 영역 */
+    .story-scroll {
+        height: 27.431vw;
+        padding: 1.458vw 0;
+        margin-top: 7.083vw;
+    }
+
+    /* 스틸컷 간격 */
+    .story-track {
+        gap: 1.181vw;
+    }
+
+    /* 개별 이미지 */
+    .story-track img {
+        width: 36.667vw;
+        height: 24.514vw;
+    }
+
+    .story-track img:last-child {
+        width: 38.333vw;
+    }
+
+    /* CHOOSE */
+    .choose {
+        height: 103.056vw;
+        padding: 15vw 13.056vw 0;
+    }
+
+    /* 제목 */
+    .choose-heading h2 {
+        font-size: 3.056vw;
+        line-height: 3.056vw;
+        letter-spacing: -0.0694vw;
+    }
+
+    /* 부제목 */
+    .choose-heading p {
+        margin-top: 2.153vw;
+        font-size: 1.25vw;
+        line-height: 1.944vw;
+        letter-spacing: -0.0694vw;
+    }
+
+    /* 카드 전체 영역 */
+    .choose-cards {
+        width: 73.889vw;
+        height: 33.056vw;
+        margin-top: 17.292vw;
+    }
+
+    /* CLICK! 및 화살표 */
+    .choose-click,
+    .choose-arrow {
+        font-size: 1.389vw;
+        line-height: 3.056vw;
+        letter-spacing: -0.0694vw;
+    }
+
+    /* 선택 이미지 */
+    .choose-images {
+        width: 39.653vw;
+        height: 33.056vw;
+    }
+
+    /* FOOTER */
+    .footer {
+        height: 13.889vw;
+        padding: 3.889vw 5%;
+        box-sizing: border-box;
+    }
+
+    /* 로고 */
+    .footer-left img {
+        width: 11.597vw;
+        height: auto;
+    }
+
+    /* 하단 안내 문구 */
+    .footer-left p {
+        font-size: 0.833vw;
+        margin-top: 1.111vw;
+    }
+
+    /* 오른쪽 영역 */
+    .footer-right {
+        gap: 0.833vw;
+    }
+
+    /* 메뉴 간격 */
+    .footer-menu {
+        gap: 2.5vw;
+    }
+
+    /* 메뉴 및 BACK TO TOP */
+    .footer-menu a,
+    .back-to-top {
+        font-size: 0.833vw;
+    }
+
 }
 
 /* 모바일 중간 너비 HERO */
@@ -689,6 +905,294 @@
         left: 71.875%;
         width: 35vw;
         height: 35vw;
+    }
+
+    /* 모바일 ABOUT */
+    .about {
+        height: 281.25vw;
+    }
+
+    /* 포스터 */
+    .about-poster {
+        top: 23.75vw;
+        left: 15.9375%;
+        width: 67.8125vw;
+        height: 91.875vw;
+    }
+
+    /* 타이틀 및 설명 영역 */
+    .about-info {
+        top: 126.25vw;
+        left: 5%;
+        width: 90%;
+    }
+
+    /* 타이틀 */
+    .about-info h2 img {
+        width: 43.125vw;
+        height: auto;
+    }
+
+    /* 모바일 본문 */
+    .about-description-mobile {
+        width: 100%;
+        margin-top: 12.1875vw;
+
+        font-size: 2.8125vw;
+        line-height: 4.375vw;
+        letter-spacing: -0.15625vw;
+    }
+
+    /* 예고편 버튼 */
+    .trailer-button {
+        width: 20.9375vw;
+        height: 5.9375vw;
+        margin-top: 12.1875vw;
+
+        font-size: 1.875vw;
+    }
+
+    /* 영화 정보표 */
+    .about-details {
+        top: 93.125vw;
+        left: 0;
+        width: 100%;
+    }
+
+    .detail-row {
+        width: 100%;
+        height: 5.46875vw;
+
+        margin-bottom: 2.46875vw;
+        padding-top: 2.1875vw;
+
+        font-size: 2.5vw;
+        line-height: 3.125vw;
+        letter-spacing: -0.15625vw;
+    }
+
+    .detail-label {
+        width: 23.75vw;
+    }
+
+    /* 모바일 CHARACTER */
+    .character {
+        height: 387.5vw;
+    }
+
+    /* 제목 영역 */
+    .character-heading {
+        width: 53.75vw;
+        margin-top: 43.125vw;
+    }
+
+    .character-heading h2 {
+        width: 56.25vw;
+        margin-left: -1.25vw;
+
+        font-size: 6.25vw;
+        line-height: 6.25vw;
+        letter-spacing: -0.15625vw;
+    }
+
+    /* 부제목 */
+    .character-heading p {
+        margin-top: 4.6875vw;
+
+        font-size: 2.8125vw;
+        line-height: 4.375vw;
+        letter-spacing: -0.15625vw;
+    }
+
+    /* 캐릭터 카드 영역 */
+    .character-cards {
+        width: 63.75vw;
+        gap: 19.0625vw;
+        margin-top: 32.8125vw;
+    }
+
+    /* 개별 카드 */
+    .character-card {
+        width: 63.75vw;
+        height: 75.3125vw;
+    }
+
+    /* 첫 번째 카드 */
+    .character-card:first-child {
+        height: 75vw;
+    }
+
+    /* 모바일 STORY */
+    .story {
+        height: 225vw;
+    }
+
+    /* 제목 및 본문 영역 */
+    .story-info {
+        top: 39.0625vw;
+        left: 5%;
+        width: 90%;
+        height: 75.9375vw;
+    }
+
+    /* 제목 */
+    .story-info h2 {
+        font-size: 6.25vw;
+        line-height: 6.25vw;
+        letter-spacing: -0.15625vw;
+    }
+
+    /* 모바일 본문 */
+    .story-description-mobile {
+        width: 100%;
+        margin-top: 9.0625vw;
+
+        font-size: 2.8125vw;
+        line-height: 4.375vw;
+        letter-spacing: -0.15625vw;
+    }
+
+    /* 스틸컷 버튼 */
+    .story-button {
+        width: 17.5vw;
+        height: 5.9375vw;
+        margin-top: 9.0625vw;
+
+        font-size: 1.875vw;
+    }
+
+    /* 스틸컷 스크롤 영역 */
+    .story-scroll {
+        top: 146.875vw;
+        height: 57.5vw;
+        padding: 3.125vw 0;
+    }
+
+    /* 스틸컷 간격 */
+    .story-track {
+        gap: 2.5vw;
+    }
+
+    /* 개별 이미지 */
+    .story-track img {
+        width: 77.5vw;
+        height: 51.875vw;
+    }
+
+    .story-track img:last-child {
+        width: 80.9375vw;
+    }
+
+    /* 모바일 CHOOSE */
+    .choose {
+        height: 337.5vw;
+        padding: 53.75vw 0 0;
+    }
+
+    /* 제목 영역 */
+    .choose-heading {
+        width: 53.75vw;
+    }
+
+    .choose-heading h2 {
+        font-size: 6.25vw;
+        line-height: 6.25vw;
+        letter-spacing: -0.15625vw;
+    }
+
+    /* 부제목 */
+    .choose-heading p {
+        margin-top: 4.6875vw;
+        font-size: 2.8125vw;
+        line-height: 4.375vw;
+        letter-spacing: -0.15625vw;
+    }
+
+    /* 카드 전체 영역 */
+    .choose-cards {
+        width: 74.375vw;
+        height: 152.5vw;
+        margin-top: 47.5vw;
+    }
+
+    /* CLICK! */
+    .choose-click {
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 13.75vw;
+
+        font-size: 3.75vw;
+        line-height: 13.75vw;
+        letter-spacing: -0.3125vw;
+    }
+
+    /* 선택 이미지 */
+    .choose-images {
+        top: 45.3125vw;
+        left: 0;
+        width: 74.375vw;
+        height: 61.875vw;
+    }
+
+    /* 모바일 화살표 */
+    .choose-arrow {
+        top: 138.75vw;
+        left: 0;
+        width: 100%;
+        height: 13.75vw;
+
+        font-size: 3.75vw;
+        line-height: 13.75vw;
+        letter-spacing: -0.3125vw;
+    }
+
+    /* 모바일 FOOTER */
+    .footer {
+        height: 75vw;
+    }
+
+    /* 로고 영역 */
+    .footer-left {
+        top: 9.375vw;
+        left: 5%;
+    }
+
+    .footer-left img {
+        width: 31.25vw;
+        height: auto;
+    }
+
+    /* 하단 안내 문구 */
+    .footer-left p {
+        top: 53.125vw;
+        left: 0;
+
+        font-size: 2.5vw;
+        line-height: 3.125vw;
+    }
+
+    /* 메뉴 */
+    .footer-menu {
+        top: 26.5625vw;
+        left: 5%;
+        gap: 2.71875vw;
+    }
+
+    .footer-menu a {
+        font-size: 2.5vw;
+        line-height: 2.5vw;
+        letter-spacing: -0.1875vw;
+    }
+
+    /* BACK TO TOP */
+    .back-to-top {
+        top: 52.1875vw;
+        left: 5%;
+
+        font-size: 2.5vw;
+        line-height: 3.125vw;
+        letter-spacing: -0.1875vw;
     }
 
 }

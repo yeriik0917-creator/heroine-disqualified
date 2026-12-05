@@ -518,29 +518,42 @@ body {
     height: 100%;
     object-fit: contain;
     display: block;
-    transition: opacity 0.3s ease;
 }
 
-/* 기본 이미지 */
-.choose-rita {
-    opacity: 1;
+/* 하트 카드 3D 원근감 */
+.choose-images {
+    perspective: 1000px;
 }
 
-/* 클릭 후 이미지 */
-.choose-hiromitsu {
+/* 하트 카드 회전 */
+.choose-images label {
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.8s ease-in-out;
+}
+
+/* 카드 앞면과 뒷면 */
+.choose-images img {
     position: absolute;
     top: 0;
     left: 0;
-    opacity: 0;
-}
-
-/* 클릭 효과 */
-.choose-images:has(input:checked) .choose-rita {
-    opacity: 0;
-}
-
-.choose-images:has(input:checked) .choose-hiromitsu {
+    backface-visibility: hidden;
     opacity: 1;
+}
+
+/* 기본 이미지 - 앞면 */
+.choose-rita {
+    transform: rotateY(0deg);
+}
+
+/* 선택 이미지 - 뒷면 */
+.choose-hiromitsu {
+    transform: rotateY(180deg);
+}
+
+/* 클릭 시 카드 뒤집기 */
+.choose-images:has(input:checked) label {
+    transform: rotateY(180deg);
 }
 
 .footer {
@@ -770,4 +783,21 @@ html {
 
 .arrow-mobile {
     display: none;
+}
+
+/* STORY 가로 스크롤바 */
+.story-scroll::-webkit-scrollbar {
+    height: 5px;
+}
+
+/* 스크롤바 배경 */
+.story-scroll::-webkit-scrollbar-track {
+    background: #E8EAFF;
+    border-radius: 10px;
+}
+
+/* 움직이는 스크롤바 */
+.story-scroll::-webkit-scrollbar-thumb {
+    background: #3A47FF;
+    border-radius: 10px;
 }
