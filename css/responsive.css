@@ -593,3 +593,102 @@
     }
 
 }
+
+/* 중간 화면 반응형 */
+@media screen and (min-width: 768px) and (max-width: 1439px) {
+
+    /* HEADER */
+    .header {
+        padding: 0 5%;
+    }
+
+    .logo {
+        flex-shrink: 0;
+    }
+
+    .menu {
+        gap: 5.28vw;
+    }
+
+    .menu a {
+        white-space: nowrap;
+    }
+
+    .music-btn {
+        width: 20px;
+        height: 20px;
+        flex-shrink: 0;
+    }
+
+    /* HERO */
+    .hero {
+        height: 69.444vw;
+        background-size: cover;
+        background-position: center;
+    }
+
+    /* HERO TITLE */
+    .hero h1 {
+        bottom: 9.4%;
+    }
+
+    .hero h1 img {
+        width: 34.653vw;
+        height: auto;
+    }
+
+    /* HERO HEART */
+    .hero-heart {
+        left: 68.403%;
+        top: 71.5%;
+        width: 3.056vw;
+        height: 3.194vw;
+    }
+
+    /* LP PLAYER */
+    .lp-btn {
+        left: 81.25%;
+        top: 39.1%;
+        width: 21.042vw;
+        height: 21.042vw;
+    }
+
+    .lp-btn.is-playing {
+        transform: translateX(-8.333vw);
+    }
+
+}
+
+/* 모바일 중간 너비 HERO */
+@media screen and (min-width: 321px) and (max-width: 767px) {
+
+    .hero {
+        height: 168.75vw;
+        background-size: cover;
+        background-position: center top;
+    }
+
+    .hero h1 {
+        top: 74.26%;
+    }
+
+    .hero h1 img {
+        width: 61.875vw;
+        height: auto;
+    }
+
+    .hero-heart {
+        top: 67.22%;
+        left: 46.875%;
+        width: 6.25vw;
+        height: 6.25vw;
+    }
+
+    .lp-btn {
+        top: 50.93%;
+        left: 71.875%;
+        width: 35vw;
+        height: 35vw;
+    }
+
+}
