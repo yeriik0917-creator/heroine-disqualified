@@ -1,0 +1,595 @@
+@media screen and (max-width: 767px) {
+
+    /* 모바일 HEADER */
+    .header {
+        height: 40px;
+        padding: 0 16px;
+    }
+
+    .logo img {
+        width: 53px;
+        height: auto;
+        display: block;
+    }
+
+    .menu {
+        gap: 12px;
+    }
+
+    .menu a {
+        font-size: 6px;
+        font-weight: 600;
+    }
+
+    .music-btn {
+        width: 8px;
+        height: 8px;
+    }
+
+    /* 모바일 HERO */
+    .hero {
+        height: 540px;
+        background-image: url("../images/hero-mobile.png");
+        background-size: cover;
+        background-position: center top;
+    }
+
+    /* 히어로 타이틀 */
+    .hero h1 {
+        top: 401px;
+        bottom: auto;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .hero h1 img {
+        width: 198px;
+        height: auto;
+    }
+
+    /* 하트 */
+    .hero-heart {
+        top: 363px;
+        left: 150px;
+        width: 20px;
+        height: 20px;
+    }
+
+    .hero-heart img {
+        width: 100%;
+        height: 100%;
+    }
+
+    /* LP 플레이어 */
+    .lp-btn {
+        top: 275px;
+        left: 230px;
+        width: 112px;
+        height: 112px;
+    }
+
+    .lp-btn.is-playing {
+        transform: translateX(-35px);
+    }
+
+    /* 모바일 ABOUT */
+    .about {
+        position: relative;
+        display: block;
+        width: 100%;
+        height: 900px;
+        padding: 0;
+        box-sizing: border-box;
+
+        background: linear-gradient(to bottom,
+                #FFFFFF 10.5%,
+                #3A47FF 89.5%);
+    }
+
+    /* 포스터 */
+    .about-poster {
+        position: absolute;
+        top: 76px;
+        left: 51px;
+
+        width: 217px;
+        height: 294px;
+        margin: 0;
+        object-fit: cover;
+    }
+
+    /* 타이틀 및 설명 영역 */
+    .about-info {
+        position: absolute;
+        top: 404px;
+        left: 16px;
+
+        width: 288px;
+        min-width: 0;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* 타이틀 */
+    .about-info h2 {
+        margin: 0;
+    }
+
+    .about-info h2 img {
+        width: 138px;
+        height: auto;
+        display: block;
+    }
+
+    /* PC 본문 숨기기 */
+    .about-description {
+        display: none;
+    }
+
+    /* 모바일 본문 */
+    .about-description-mobile {
+        display: block;
+        width: 288px;
+        margin: 39px 0 0;
+
+        color: #FFFFFF;
+        font-size: 9px;
+        font-weight: 400;
+        line-height: 14px;
+        letter-spacing: -0.5px;
+        text-align: center;
+    }
+
+    /* 예고편 버튼 */
+    .trailer-button {
+        width: 67px;
+        height: 19px;
+        padding: 0;
+        margin-top: 39px;
+
+        font-size: 6px;
+        font-weight: 500;
+    }
+
+    /* 영화 정보표 */
+    .about-details {
+        position: absolute;
+        top: 298px;
+        left: 0;
+
+        width: 288px;
+        margin: 0;
+    }
+
+    .detail-row {
+        display: flex;
+        align-items: flex-end;
+
+        width: 288px;
+        height: 17.5px;
+        box-sizing: border-box;
+
+        margin-bottom: 7.9px;
+        padding-top: 7px;
+
+        border-top: 1px solid #FFFFFF;
+
+        color: #FFFFFF;
+        font-size: 8px;
+        font-weight: 400;
+        line-height: 10px;
+        letter-spacing: -0.5px;
+    }
+
+    .detail-label {
+        width: 76px;
+        flex-shrink: 0;
+        font-weight: 500;
+    }
+
+    /* 모바일 CHARACTER */
+    .character {
+        width: 100%;
+        height: 1240px;
+        padding: 0;
+        box-sizing: border-box;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+
+        background: linear-gradient(to bottom,
+                #3A47FF 10%,
+                #FFFFFF 100%);
+    }
+
+    /* 제목 영역 */
+    .character-heading {
+        width: 172px;
+        margin-top: 138px;
+        text-align: center;
+        color: #FFFFFF;
+    }
+
+    .character-heading h2 {
+        width: 180px;
+        margin: 0 0 0 -4px;
+
+        font-size: 20px;
+        font-weight: 700;
+        line-height: 20px;
+        letter-spacing: -0.5px;
+        white-space: nowrap;
+    }
+
+    .character-heading p {
+        margin: 15px 0 0;
+
+        font-size: 9px;
+        font-weight: 400;
+        line-height: 14px;
+        letter-spacing: -0.5px;
+        white-space: nowrap;
+    }
+
+    /* 캐릭터 카드 영역 */
+    .character-cards {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        width: 204px;
+        gap: 61px;
+        margin-top: 105px;
+    }
+
+    /* 개별 카드 */
+    .character-card {
+        position: relative;
+        width: 204px;
+        height: 241px;
+        flex-shrink: 0;
+
+        box-shadow: 1px 4px 12px rgba(0, 0, 0, 0.10);
+    }
+
+    /* 첫 번째 카드 */
+    .character-card:first-child {
+        height: 240px;
+    }
+
+    /* 카드 이미지 */
+    .character-card img {
+        position: absolute;
+        top: 0;
+        left: 0;
+
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+
+    /* 모바일 캐릭터 터치 전환 */
+
+    /* PC 호버 효과가 모바일에 남지 않도록 */
+    .character-card:hover .card-default {
+        opacity: 1;
+    }
+
+    .character-card:hover .card-hover {
+        opacity: 0;
+    }
+
+    /* 체크박스를 선택하면 이미지 전환 */
+    .character-card:has(.card-toggle:checked) .card-default,
+    .character-card:hover:has(.card-toggle:checked) .card-default {
+        opacity: 0;
+    }
+
+    .character-card:has(.card-toggle:checked) .card-hover,
+    .character-card:hover:has(.card-toggle:checked) .card-hover {
+        opacity: 1;
+    }
+
+    /* 모바일 STORY */
+    .story {
+        position: relative;
+        width: 100%;
+        height: 720px;
+        box-sizing: border-box;
+        background: #FFFFFF;
+    }
+
+    /* 제목 및 본문 영역 */
+    .story-info {
+        position: absolute;
+        top: 125px;
+        left: 16px;
+
+        width: 288px;
+        height: 243px;
+        margin: 0;
+
+        display: block;
+    }
+
+    /* 제목 */
+    .story-info h2 {
+        margin: 0;
+
+        color: #3A47FF;
+        font-size: 20px;
+        font-weight: 700;
+        line-height: 20px;
+        letter-spacing: -0.5px;
+    }
+
+    /* PC용 본문 숨기기 */
+    .story-description {
+        display: none;
+    }
+
+    /* 모바일용 본문 */
+    .story-description-mobile {
+        display: block;
+        width: 288px;
+        margin: 29px 0 0;
+
+        color: #3A47FF;
+        font-size: 9px;
+        font-weight: 400;
+        line-height: 14px;
+        letter-spacing: -0.5px;
+        text-align: left;
+    }
+
+    /* 스틸컷 버튼 */
+    .story-button {
+        width: 56px;
+        height: 19px;
+        padding: 0;
+        margin-top: 29px;
+
+        font-size: 6px;
+        font-weight: 500;
+    }
+
+    /* 스틸컷 스크롤 영역 */
+    .story-scroll {
+        position: absolute;
+        top: 470px;
+        left: 0;
+
+        width: 100%;
+        height: 184px;
+        box-sizing: border-box;
+        padding: 10px 0;
+        margin: 0;
+
+        overflow-x: auto;
+        overflow-y: hidden;
+    }
+
+    /* 스틸컷 가로 배치 */
+    .story-track {
+        display: flex;
+        gap: 8px;
+        width: max-content;
+    }
+
+    /* 스틸컷 이미지 */
+    .story-track img {
+        width: 248px;
+        height: 166px;
+        object-fit: cover;
+        flex-shrink: 0;
+        display: block;
+    }
+
+    /* 마지막 스틸컷 */
+    .story-track img:last-child {
+        width: 259px;
+    }
+
+    /* 모바일 CHOOSE */
+    .choose {
+        width: 100%;
+        height: 1080px;
+        padding: 172px 0 0;
+        box-sizing: border-box;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        background: linear-gradient(to bottom,
+                #FFFFFF 0%,
+                #54FFEB 100%);
+    }
+
+    /* 제목 영역 */
+    .choose-heading {
+        width: 172px;
+        text-align: center;
+        color: #3A47FF;
+    }
+
+    .choose-heading h2 {
+        margin: 0;
+        font-size: 20px;
+        font-weight: 700;
+        line-height: 20px;
+        letter-spacing: -0.5px;
+        white-space: nowrap;
+    }
+
+    .choose-heading p {
+        margin: 15px 0 0;
+        font-size: 9px;
+        font-weight: 400;
+        line-height: 14px;
+        letter-spacing: -0.5px;
+        white-space: nowrap;
+    }
+
+    /* 카드 전체 영역 */
+    .choose-cards {
+        position: relative;
+        display: block;
+
+        width: 238px;
+        height: 488px;
+        margin-top: 152px;
+    }
+
+    /* CLICK! */
+    .choose-click {
+        position: absolute;
+        top: 0;
+        left: 0;
+
+        width: 238px;
+        height: 44px;
+
+        color: #FFB0CC;
+        font-size: 12px;
+        font-weight: 700;
+        line-height: 44px;
+        letter-spacing: -1px;
+        text-align: center;
+    }
+
+    /* 이미지 */
+    .choose-images {
+        position: absolute;
+        top: 145px;
+        left: 0;
+
+        width: 238px;
+        height: 198px;
+
+        filter: drop-shadow(1px 4px 12px rgba(0, 0, 0, 0.10));
+    }
+
+    .choose-images label {
+        display: block;
+        width: 100%;
+        height: 100%;
+    }
+
+    .choose-images img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+    /* 모바일 화살표 */
+    .choose-arrow {
+        position: absolute;
+        top: 444px;
+        left: 0;
+
+        width: 238px;
+        height: 44px;
+
+        color: #FFB0CC;
+        font-size: 12px;
+        font-weight: 700;
+        line-height: 44px;
+        letter-spacing: -1px;
+        text-align: center;
+    }
+
+    .arrow-pc {
+        display: none;
+    }
+
+    .arrow-mobile {
+        display: inline;
+    }
+
+    /* 모바일 FOOTER */
+    .footer {
+        position: relative;
+        width: 100%;
+        height: 240px;
+        padding: 0;
+        box-sizing: border-box;
+
+        background-color: #54FFEB;
+    }
+
+    /* 로고 */
+    .footer-left {
+        position: absolute;
+        top: 30px;
+        left: 16px;
+    }
+
+    .footer-left img {
+        width: 100px;
+        height: auto;
+        display: block;
+    }
+
+    /* 하단 안내 문구 */
+    .footer-left p {
+        position: absolute;
+        top: 170px;
+        left: 0;
+
+        margin: 0;
+        color: #FFFFFF;
+        font-size: 8px;
+        font-weight: 400;
+        line-height: 10px;
+        white-space: nowrap;
+    }
+
+    /* 오른쪽 영역 초기화 */
+    .footer-right {
+        position: static;
+        display: block;
+    }
+
+    /* 메뉴 */
+    .footer-menu {
+        position: absolute;
+        top: 85px;
+        left: 16px;
+
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8.7px;
+    }
+
+    /* 메뉴 글자 */
+    .footer-menu a {
+        color: #FFFFFF;
+        font-size: 8px;
+        font-weight: 600;
+        line-height: 8px;
+        letter-spacing: -0.6px;
+        text-decoration: none;
+    }
+
+    /* BACK TO TOP */
+    .back-to-top {
+        position: absolute;
+        top: 167px;
+        left: 16px;
+
+        color: #FFFFFF;
+        font-size: 8px;
+        font-weight: 600;
+        line-height: 10px;
+        letter-spacing: -0.6px;
+        text-decoration: none;
+    }
+
+}
