@@ -229,7 +229,7 @@
         margin: 15px 0 0;
 
         font-size: 9px;
-        font-weight: 400;
+        font-weight: 500;
         line-height: 14px;
         letter-spacing: -0.5px;
         white-space: nowrap;
@@ -430,7 +430,7 @@
     .choose-heading p {
         margin: 15px 0 0;
         font-size: 9px;
-        font-weight: 400;
+        font-weight: 500;
         line-height: 14px;
         letter-spacing: -0.5px;
         white-space: nowrap;
@@ -1195,4 +1195,11 @@
         letter-spacing: -0.1875vw;
     }
 
+}
+
+/* 모바일 섹션 경계선 보정 */
+@media screen and (max-width: 767px) {
+    .story {
+        margin-top: -1px;
+    }
 }
